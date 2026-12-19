@@ -277,6 +277,7 @@ Short description.
 - [Greenwashing Checker](https://greenwashing-checker.com) - Tool to detect greenwashing in corporate sustainability claims.
 - [Mattermore.io](https://www.mattermore.io/) - Newsletter highlighting companies using AI & data science to reverse climate change; useful for discovering new initiatives/work opportunities, delivered every week.
 - [Norrsken Foundation](https://www.norrsken.org/) - Swedish foundation which supports and invests in organizations that have a positive impact on society.
+- [PackConforme PPWR guide](https://packconforme.com/en/blog/reglamento-ue-2025-40-ppwr-guia/) - Free guide to EU packaging compliance and technical documentation, plus [open data on Portugal's packaging producer registrations](https://doi.org/10.5281/zenodo.25393698).
 
 ## Research
 
